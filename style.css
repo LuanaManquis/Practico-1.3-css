@@ -1,0 +1,23 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 12px;
+  max-width: 1100px;
+  margin: 20px auto;
+  box-sizing: border-box;
+}
+
+header, main, footer {
+  border: 2px solid #222;
+  padding: 12px;
+  font-family: Arial, sans-serif;
+  background: #fff;
+}
+
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
